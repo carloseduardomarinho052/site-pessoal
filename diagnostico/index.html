@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagnóstico de Marketing Gratuito | DataPulse</title>
+<meta name="description" content="Pare de depender só de indicação. Em um diagnóstico gratuito de 30 minutos, descubra onde sua empresa está perdendo clientes para o concorrente e como gerar clientes novos todo mês.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO
+   ========================================================= */
+window.LP_CONFIG = {
+  nome: "Carlos Eduardo",
+  whatsapp: "5598982816242",
+  webhookUrl: "https://hook.eu2.make.com/fhzuqll09ydyt82hfyml3ro8z4wgqxn1",
+  fotoUrl: "carlos-eduardo.jpg",   // foto na mesma pasta da página
+  cnpj: "",             // opcional: "00.000.000/0001-00" (aparece no rodapé)
+  gtmId: ""             // opcional: "GTM-XXXXXXX"
+};
+</script>
+
+<script>
+(function(){
+  var id = window.LP_CONFIG.gtmId;
+  window.dataLayer = window.dataLayer || [];
+  if(!id) return;
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event:'gtm.js'});
+  var s = document.createElement('script'); s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+  document.head.appendChild(s);
+})();
+</script>
+
+<style>
+  :root{
+    --bg:#020618;
+    --surface:#0f172b;
+    --surface-2:#1d293d;
+    --line:rgba(144,161,185,.16);
+    --line-2:rgba(144,161,185,.28);
+    --heading:#ffffff;
+    --text:#e2e8f0;
+    --soft:#cad5e2;
+    --muted:#90a1b9;
+    --subtle:#62748e;
+    --primary:#4f39f6;
+    --primary-hover:#615fff;
+    --brand:#7c86ff;
+    --brand-soft:#a3b3ff;
+    --brand-deep:#1e1a4d;
+    --data:#00d3f2;
+    --data-soft:#53eafd;
+    --success:#00d492;
+    --danger:#ff6467;
+    --grad:linear-gradient(to right,#7c86ff,#53eafd,#00d492);
+    --radius:12px;
+    --max:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit}
+  b,strong{color:var(--heading)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;position:relative}
+  section{padding:96px 0;position:relative}
+  h1,h2,h3{line-height:1.15;color:var(--heading)}
+  h2{font-size:clamp(28px,3.6vw,38px);font-weight:700;margin-bottom:16px;max-width:820px;letter-spacing:-0.02em}
+  .lead{font-size:clamp(16px,1.6vw,18px);color:var(--muted);max-width:700px}
+  .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-soft);margin-bottom:16px}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:500;color:var(--soft);background:rgba(79,57,246,.12);border:1px solid rgba(124,134,255,.3);padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--success);box-shadow:0 0 10px var(--success)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--primary);color:#fff;font-weight:600;font-size:16px;padding:16px 32px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease, background .15s ease, box-shadow .15s ease;box-shadow:0 20px 25px -5px rgba(79,57,246,.3),0 8px 10px -6px rgba(79,57,246,.3)}
+  .btn:hover{background:var(--primary-hover);transform:translateY(-1px)}
+  .btn::after{content:"→";font-weight:700}
+  .btn.no-arrow::after{content:none}
+  .btn[disabled]{opacity:.7;cursor:wait}
+  .center{text-align:center}
+
+  /* brilhos de fundo */
+  .glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0}
+  .glow.a{width:520px;height:520px;background:#4f39f6;top:-180px;left:-160px}
+  .glow.b{width:420px;height:420px;background:#00b8db;top:120px;right:-160px;opacity:.18}
+  .hero > .wrap,section > .wrap{z-index:1}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(2,6,24,.75);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--heading);text-decoration:none;letter-spacing:-0.01em}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#4f39f6,#00d3f2);display:grid;place-items:center;box-shadow:0 6px 18px rgba(79,57,246,.4)}
+  .logo-mark svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .logo-txt span{color:var(--brand)}
+  header .btn{padding:10px 20px;font-size:14px;box-shadow:0 10px 15px -3px rgba(79,57,246,.25)}
+  header .btn::after{content:none}
+
+  /* Hero */
+  .hero{padding:72px 0 88px;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;margin-bottom:22px;letter-spacing:-1.5px}
+  .hero .lead{margin-bottom:30px;font-size:clamp(16px,1.7vw,19px)}
+  .micro{font-size:14px;color:var(--subtle);margin-top:12px}
+  .trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
+  .trust div{background:rgba(15,23,43,.7);border:1px solid var(--line);border-radius:var(--radius);padding:14px;font-size:13px;color:var(--muted);line-height:1.35}
+  .trust b{display:block;font-size:20px;font-weight:800;letter-spacing:-0.02em;margin-bottom:2px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  .form-card{background:rgba(15,23,43,.85);border:1px solid var(--line-2);border-radius:18px;padding:28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(124,134,255,.06) inset;backdrop-filter:blur(8px)}
+  .form-card h3{font-size:21px;font-weight:700;margin-bottom:6px}
+  .form-card p.sub{font-size:15px;color:var(--muted);margin-bottom:20px}
+  form{display:grid;gap:14px}
+  label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--soft)}
+  input,select{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line-2);border-radius:10px;background:var(--bg);color:var(--heading);width:100%;appearance:none}
+  select{background-image:linear-gradient(45deg,transparent 50%,#90a1b9 50%),linear-gradient(135deg,#90a1b9 50%,transparent 50%);background-position:calc(100% - 20px) 55%,calc(100% - 15px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:40px}
+  select option{background:var(--surface);color:var(--text)}
+  input::placeholder{color:var(--subtle)}
+  input:focus,select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(124,134,255,.2)}
+  form .btn{width:100%;margin-top:4px}
+  .form-note{font-size:12px;color:var(--subtle);text-align:center}
+  .form-ok{display:none;text-align:center;padding:24px 4px}
+  .form-ok .ok-icon{width:56px;height:56px;border-radius:50%;background:rgba(0,212,146,.12);border:1px solid rgba(0,212,146,.35);color:var(--success);display:grid;place-items:center;font-size:26px;font-weight:800;margin:0 auto 14px}
+  .form-ok h4{font-size:21px;margin-bottom:8px;color:var(--heading)}
+  .form-ok p{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .form-ok a{font-size:15px;font-weight:600;color:var(--brand-soft)}
+
+  /* Dores */
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .pain{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .2s}
+  .pain:hover{border-color:var(--line-2)}
+  .pain.top{background:linear-gradient(180deg,rgba(255,100,103,.08),rgba(15,23,43,1) 60%);border-color:rgba(255,100,103,.3)}
+  .pain .ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:rgba(255,100,103,.12);color:var(--danger);font-weight:800;margin-bottom:14px;font-size:15px}
+  .pain h3{font-size:17px;font-weight:700;margin-bottom:8px}
+  .pain p{color:var(--muted);font-size:15px}
+  .closing{margin-top:36px;font-size:clamp(18px,2vw,21px);font-weight:600;max-width:780px;color:var(--soft)}
+  .closing span{color:var(--heading)}
+
+  /* Causa */
+  .band{background:linear-gradient(180deg,var(--bg),#060b22 40%,var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cause-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .cost{background:var(--surface);border:1px solid rgba(255,100,103,.25);border-radius:var(--radius);padding:26px}
+  .cost h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--danger);margin-bottom:16px}
+  .cost ul{list-style:none;display:grid;gap:14px}
+  .cost li{display:flex;gap:12px;color:var(--soft);font-size:16px}
+  .cost li::before{content:"!";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(255,100,103,.14);color:var(--danger);display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:2px}
+  .bridge{margin:64px 0 28px;font-size:clamp(20px,2.4vw,26px);font-weight:700;max-width:840px;line-height:1.35;color:var(--heading)}
+  .pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .pillar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;position:relative;overflow:hidden}
+  .pillar::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--grad);opacity:.8}
+  .pillar .n{font-size:12px;font-weight:700;color:var(--data);margin-bottom:10px;letter-spacing:.06em}
+  .pillar h3{font-size:16px;font-weight:700;margin-bottom:8px}
+  .pillar p{font-size:14px;color:var(--muted)}
+
+  /* Oferta */
+  .offer{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .offer-list{list-style:none;display:grid;gap:14px;margin:26px 0}
+  .offer-list li{display:flex;gap:12px;align-items:flex-start;color:var(--soft)}
+  .check{flex:none;width:22px;height:22px;border-radius:50%;background:rgba(0,212,146,.14);color:var(--success);display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:2px}
+  .risk{background:rgba(79,57,246,.1);border:1px solid rgba(124,134,255,.25);border-radius:12px;padding:16px 18px;color:var(--soft);font-size:15px;margin-bottom:26px}
+
+  .sample{background:var(--surface);border:1px solid var(--line-2);border-radius:18px;padding:24px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+  .sample-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}
+  .sample-head h3{font-size:16px;font-weight:700}
+  .badge{font-size:11px;font-weight:600;color:var(--muted);background:var(--bg);border:1px solid var(--line-2);padding:4px 10px;border-radius:999px;white-space:nowrap;text-transform:uppercase;letter-spacing:.06em}
+  .metric{display:grid;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+  .metric-row{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+  .metric-row b{text-align:right}
+  .metric-row b.bad{color:var(--danger)}
+  .bar{height:8px;border-radius:99px;background:var(--bg);overflow:hidden;display:flex;gap:2px}
+  .bar i{display:block;height:100%;border-radius:99px}
+  .bar .you{background:var(--data)}
+  .bar .them{background:var(--surface-2)}
+  .legend{display:flex;gap:14px;font-size:12px;color:var(--subtle);flex-wrap:wrap}
+  .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:middle}
+  .legend .l-you::before{background:var(--data)}
+  .legend .l-them::before{background:#45556c}
+  .actions{margin-top:4px;padding-top:14px;border-top:1px solid var(--line)}
+  .actions h4{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--success);margin-bottom:10px}
+  .actions ol{padding-left:20px;display:grid;gap:6px;font-size:14px;color:var(--soft)}
+
+  /* Passos */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:step}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+  .step::before{counter-increment:step;content:"0" counter(step);display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:rgba(79,57,246,.15);border:1px solid rgba(124,134,255,.3);color:var(--brand-soft);font-weight:700;font-size:14px;margin-bottom:16px}
+  .step h3{font-size:16px;font-weight:700;margin-bottom:6px}
+  .step p{font-size:15px;color:var(--muted)}
+
+  /* Prova */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px 26px}
+  .stat b{display:block;font-size:clamp(40px,5vw,56px);font-weight:800;letter-spacing:-0.03em;line-height:1;margin-bottom:12px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:16px}
+  .segments{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .segments p{font-size:12px;font-weight:600;color:var(--subtle);margin-right:6px;text-transform:uppercase;letter-spacing:.08em}
+  .chip{font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--surface);color:var(--soft)}
+
+  /* Sobre */
+  .about{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:40px}
+  .avatar{width:160px;height:160px;border-radius:22px;background:linear-gradient(135deg,#4f39f6,#00d3f2);color:#fff;display:grid;place-items:center;font-size:52px;font-weight:800;letter-spacing:-0.03em;overflow:hidden}
+  .avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+  .about p{color:var(--muted);margin-top:12px;max-width:700px}
+  .about .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .about .chip{font-size:13px;padding:5px 12px;background:var(--bg)}
+
+  /* Para quem */
+  .fit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+  .fit-box{border-radius:var(--radius);padding:28px;border:1px solid var(--line);background:var(--surface)}
+  .fit-box.yes{border-color:rgba(0,212,146,.3)}
+  .fit-box.no{border-color:rgba(255,100,103,.25)}
+  .fit-box h3{font-size:18px;font-weight:700;margin-bottom:16px}
+  .fit-box ul{list-style:none;display:grid;gap:12px;color:var(--soft)}
+  .fit-box.yes li::before{content:"✓  ";color:var(--success);font-weight:800}
+  .fit-box.no li::before{content:"✕  ";color:var(--danger);font-weight:800}
+
+  /* FAQ */
+  .faq{margin-top:36px;display:grid;gap:10px;max-width:820px}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 22px;transition:border-color .2s}
+  details[open]{border-color:rgba(124,134,255,.35)}
+  summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:16px;color:var(--heading);display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;line-height:1;color:var(--brand)}
+  details[open] summary::after{content:"–"}
+  details p{padding:0 0 20px;color:var(--muted)}
+
+  /* CTA final */
+  .final{overflow:hidden}
+  .final .lead{margin:0 auto 32px}
+  .final h2{margin-left:auto;margin-right:auto}
+  .final .form-card{max-width:540px;margin:0 auto;text-align:left}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--subtle)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);text-decoration:none}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+
+  @media (max-width:980px){
+    .pillars{grid-template-columns:repeat(2,1fr)}
+    .pillars .pillar:last-child{grid-column:1 / -1}
+    .trust{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:900px){
+    section{padding:68px 0}
+    .hero{padding:36px 0 60px}
+    .hero-grid,.offer,.cause-grid{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr;padding:28px;gap:24px}
+    .pains{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .stats,.fit{grid-template-columns:1fr}
+    .avatar{width:104px;height:104px;font-size:36px;border-radius:18px}
+    .offer{gap:36px}
+  }
+  @media (max-width:520px){
+    .steps,.pillars{grid-template-columns:1fr}
+    header .btn{padding:9px 14px;font-size:13px}
+    .logo{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="DataPulse"><span class="logo-mark"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><span class="logo-txt">Data<span>Pulse</span></span></a>
+    <a href="#agendar" class="btn" data-cta="header">Agendar diagnóstico</a>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="glow a"></div><div class="glow b"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Diagnóstico de marketing gratuito · 30 min · online</span>
+      <h1>Sua empresa não pode depender só de <span class="grad">indicação para vender</span></h1>
+      <p class="lead">Enquanto você espera o próximo cliente indicado, seu concorrente aparece no Google e no Instagram de quem está procurando o que você vende. Em um diagnóstico gratuito de 30 minutos, eu mostro onde sua empresa está perdendo clientes e o que fazer para gerar clientes novos todo mês.</p>
+      <a href="#agendar" class="btn" data-cta="hero">Agendar meu diagnóstico gratuito</a>
+      <p class="micro">30 minutos · online · sem compromisso</p>
+      <div class="trust">
+        <div><b>6 anos</b>no mercado de marketing digital</div>
+        <div><b>+60</b>empresas atendidas</div>
+        <div><b>+R$ 1 milhão</b>gerenciado em anúncios</div>
+        <div><b>Direto</b>com o especialista, sem intermediário</div>
+      </div>
+    </div>
+
+    <div class="form-card" id="agendar">
+      <h3>Agende seu diagnóstico gratuito</h3>
+      <p class="sub">Preencha em menos de 1 minuto. Eu te chamo no WhatsApp para combinar o melhor horário.</p>
+      <form data-lead-form="hero" novalidate>
+        <label>Nome
+          <input type="text" name="nome" autocomplete="name" required>
+        </label>
+        <label>WhatsApp
+          <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
+        </label>
+        <label>Empresa ou Instagram
+          <input type="text" name="empresa" placeholder="Nome da empresa ou @instagram" required>
+        </label>
+        <label>Segmento
+          <select name="segmento" required>
+            <option value="">Selecione</option>
+            <option>Serviços</option>
+            <option>Comércio ou loja física</option>
+            <option>Saúde ou clínica</option>
+            <option>Loja virtual</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Como os clientes chegam hoje?
+          <select name="origem_clientes" required>
+            <option value="">Selecione</option>
+            <option>Quase tudo por indicação</option>
+            <option>Instagram</option>
+            <option>Google</option>
+            <option>Já invisto em anúncios</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Quanto pode investir em anúncios por mês?
+          <select name="investimento" required>
+            <option value="">Selecione</option>
+            <option>Ainda não sei</option>
+            <option>Até R$ 1 mil</option>
+            <option>R$ 1 mil a R$ 3 mil</option>
+            <option>Acima de R$ 3 mil</option>
+          </select>
+        </label>
+        <button type="submit" class="btn">Agendar meu diagnóstico gratuito</button>
+        <p class="form-note">Resposta no WhatsApp em até 1 dia útil. Seus dados não são compartilhados.</p>
+      </form>
+      <div class="form-ok">
+        <div class="ok-icon">✓</div>
+        <h4>Recebido!</h4>
+        <p>Vou te chamar no WhatsApp em até 1 dia útil para combinar o melhor horário do seu diagnóstico.</p>
+        <a href="#" data-wa data-cta="obrigado">Prefere adiantar? Me chame no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. DORES -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <span class="eyebrow">Isso é com você?</span>
+    <h2>Você se reconhece em alguma dessas situações?</h2>
+    <div class="pains">
+      <div class="pain top">
+        <div class="ic">!</div>
+        <h3>Depende de indicação</h3>
+        <p>Tem mês que chove cliente e tem mês que não aparece ninguém. Você não controla quando o próximo vai chegar.</p>
+      </div>
+      <div class="pain top">
+        <div class="ic">!</div>
+        <h3>O concorrente aparece mais</h3>
+        <p>Seu concorrente nem é melhor que você, mas aparece primeiro no Google e está em todo lugar no Instagram. O cliente fecha com quem ele vê.</p>
+      </div>
+      <div class="pain">
+        <div class="ic">!</div>
+        <h3>Já tentou anunciar e não deu certo</h3>
+        <p>Impulsionou post, contratou alguém, gastou e não viu retorno. Ficou a sensação de que anúncio não funciona para o seu negócio.</p>
+      </div>
+      <div class="pain">
+        <div class="ic">!</div>
+        <h3>O contato não vira venda</h3>
+        <p>Chegam mensagens no WhatsApp, mas muitas esfriam sem resposta. Ninguém sabe quantos orçamentos viraram venda.</p>
+      </div>
+      <div class="pain">
+        <div class="ic">!</div>
+        <h3>Não sabe de onde vêm os clientes</h3>
+        <p>Você investe em marketing, mas não sabe dizer o que trouxe cliente e o que foi dinheiro jogado fora.</p>
+      </div>
+      <div class="pain">
+        <div class="ic">!</div>
+        <h3>Tudo depende de você</h3>
+        <p>Você vende, atende, posta e ainda tenta fazer marketing nas horas vagas. Não sobra tempo para pensar em crescer.</p>
+      </div>
+    </div>
+    <p class="closing">Se você marcou pelo menos uma, o problema não é a qualidade do seu serviço. <span class="grad">É a forma como os clientes estão chegando até você.</span></p>
+  </div>
+</section>
+
+<!-- 3. CAUSA -->
+<section class="band">
+  <div class="wrap">
+    <span class="eyebrow">Por que isso acontece</span>
+    <div class="cause-grid">
+      <div>
+        <h2>Por que isso acontece (e não é culpa do seu produto)</h2>
+        <p class="lead">Hoje, quase todo mundo pesquisa no Google ou procura no Instagram antes de comprar, até quando recebe uma indicação. Quem não aparece nesses momentos fica fora da disputa. Indicação é ótima, mas não dá para escalar: depende da boa vontade de quem já é cliente.</p>
+      </div>
+      <div class="cost">
+        <h3>O que custa esperar</h3>
+        <ul>
+          <li>Cada mês sem aparecer é um mês de clientes indo para o concorrente.</li>
+          <li>Quanto mais o concorrente investe, mais caro fica para você entrar depois.</li>
+          <li>Sem saber o que traz venda, cada real investido em marketing vira aposta.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="bridge">A saída não é postar mais nem impulsionar post. É ter um sistema que faça sua empresa ser <span class="grad">encontrada, lembrada, escolhida e procurada de novo.</span></p>
+    <div class="pillars">
+      <div class="pillar"><div class="n">01</div><h3>Ser encontrado</h3><p>Aparecer no Google para quem já está procurando o que você vende.</p></div>
+      <div class="pillar"><div class="n">02</div><h3>Ser lembrado</h3><p>Anúncios no Instagram e no Facebook para quem ainda não conhece você e para quem já visitou.</p></div>
+      <div class="pillar"><div class="n">03</div><h3>Não perder o cliente</h3><p>Atendimento rápido, WhatsApp e CRM organizados para nenhum contato esfriar.</p></div>
+      <div class="pillar"><div class="n">04</div><h3>Fazer o cliente voltar</h3><p>Relacionamento com quem já comprou, para gerar recompra e novas indicações.</p></div>
+      <div class="pillar"><div class="n">05</div><h3>Medir tudo</h3><p>Saber exatamente quais anúncios trazem cliente e quanto cada um custa.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. OFERTA -->
+<section>
+  <div class="wrap offer">
+    <div>
+      <span class="eyebrow">A oferta</span>
+      <h2>Diagnóstico de marketing gratuito</h2>
+      <p class="lead">Uma conversa de 30 minutos, online, em que eu analiso como sua empresa é encontrada hoje. Você sai com um plano claro do que fazer.</p>
+      <ul class="offer-list">
+        <li><span class="check">✓</span><span>Como sua empresa aparece hoje no Google e no Instagram, comparada aos seus concorrentes</span></li>
+        <li><span class="check">✓</span><span>Onde os clientes estão escapando, do primeiro contato até o orçamento</span></li>
+        <li><span class="check">✓</span><span>Quais canais fazem sentido para o seu negócio e quanto investir para começar</span></li>
+        <li><span class="check">✓</span><span>3 ações práticas para aplicar, contratando ou não</span></li>
+      </ul>
+      <div class="risk"><b>Sem compromisso.</b> Se fizer sentido trabalharmos juntos, eu apresento uma proposta. Se não fizer, você fica com o diagnóstico do mesmo jeito.</div>
+      <a href="#agendar" class="btn" data-cta="oferta">Quero meu diagnóstico gratuito</a>
+    </div>
+
+    <div class="sample" aria-label="Exemplo de diagnóstico com dados fictícios">
+      <div class="sample-head">
+        <h3>Exemplo de diagnóstico</h3>
+        <span class="badge">Dados fictícios</span>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span>Aparece no Google para "serviço + cidade"</span><b class="bad">1 em 10 buscas</b></div>
+        <div class="bar"><i class="you" style="width:10%"></i><i class="them" style="width:70%"></i></div>
+        <div class="legend"><span class="l-you">Sua empresa</span><span class="l-them">Concorrente principal (7 em 10)</span></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span>Anúncios ativos no Instagram</span><b class="bad">Nenhum · concorrente: 6</b></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span>Tempo médio de resposta no WhatsApp</span><b class="bad">5 horas</b></div>
+      </div>
+      <div class="metric">
+        <div class="metric-row"><span>Sabe quais clientes vieram de anúncio?</span><b class="bad">Não</b></div>
+      </div>
+      <div class="actions">
+        <h4>3 ações práticas</h4>
+        <ol>
+          <li>Campanha no Google para as buscas com intenção de compra na sua cidade</li>
+          <li>Resposta automática e funil de atendimento no WhatsApp</li>
+          <li>Rastreamento para saber de onde vem cada cliente</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. COMO FUNCIONA -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Do formulário ao plano em poucos dias</h2>
+    <div class="steps">
+      <div class="step"><h3>Preencha o formulário</h3><p>Leva menos de 1 minuto.</p></div>
+      <div class="step"><h3>Combinamos o horário no WhatsApp</h3><p>Eu te chamo em até 1 dia útil.</p></div>
+      <div class="step"><h3>Diagnóstico de 30 minutos</h3><p>Por videochamada, no horário que for melhor para você.</p></div>
+      <div class="step"><h3>Você recebe o plano</h3><p>E, se quiser, uma proposta para colocar em prática.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PROVA -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Experiência</span>
+    <h2>Experiência de quem já ajudou dezenas de empresas a crescer</h2>
+    <div class="stats">
+      <div class="stat"><b>6 anos</b><span>no mercado de marketing digital</span></div>
+      <div class="stat"><b>+60</b><span>empresas atendidas</span></div>
+      <div class="stat"><b>+R$ 1 mi</b><span>gerenciado em anúncios</span></div>
+    </div>
+    <div class="segments">
+      <p>Segmentos atendidos:</p>
+      <span class="chip">Comércio</span><span class="chip">Loja virtual</span><span class="chip">Saúde</span><span class="chip">Educação</span><span class="chip">Imobiliário</span><span class="chip">Serviços locais</span>
+    </div>
+  </div>
+</section>
+
+<!-- 7. QUEM SOU EU -->
+<section style="padding-top:24px">
+  <div class="wrap about">
+    <div class="avatar" id="avatar">CE</div>
+    <div>
+      <span class="eyebrow">Quem vai cuidar da sua empresa</span>
+      <h2>Prazer, eu sou o <span data-nome>Carlos Eduardo</span></h2>
+      <p>Estou há 6 anos no mercado de marketing digital. Há quase 2 anos sou gestor de tráfego em uma agência de marketing de grande porte, cuidando de empresas de vários segmentos. Já atendi mais de 60 empresas e gerenciei mais de R$ 1 milhão em anúncios.</p>
+      <p>Meu trabalho junta três coisas: anúncios que trazem cliente, dados para saber o que funciona e automação para nenhum contato se perder.</p>
+      <p><b>Aqui você fala direto comigo.</b> Quem faz o seu diagnóstico é quem vai cuidar da sua empresa, com CNPJ e nota fiscal.</p>
+      <div class="chips">
+        <span class="chip">Google Ads</span><span class="chip">Meta Ads</span><span class="chip">LinkedIn Ads</span><span class="chip">TikTok Ads</span><span class="chip">Google Analytics</span><span class="chip">CRM e automação</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PARA QUEM É -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Para quem é</span>
+    <h2>O diagnóstico é para empresas que querem crescer com previsibilidade</h2>
+    <div class="fit">
+      <div class="fit-box yes">
+        <h3>É para você se</h3>
+        <ul>
+          <li>Sua empresa vende serviço, tem loja física, clínica ou loja virtual</li>
+          <li>Hoje a maior parte dos clientes chega por indicação</li>
+          <li>Você vê concorrentes aparecendo mais que você no Google e no Instagram</li>
+          <li>Você está disposto a investir em anúncios para ter clientes todo mês</li>
+        </ul>
+      </div>
+      <div class="fit-box no">
+        <h3>Não é para você se</h3>
+        <ul>
+          <li>Você procura só posts bonitos para o Instagram</li>
+          <li>Você espera resultado sem nenhum investimento em anúncio</li>
+          <li>Você busca o serviço mais barato, e não o retorno</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section style="padding-top:24px">
+  <div class="wrap">
+    <span class="eyebrow">Perguntas frequentes</span>
+    <h2>Antes de agendar</h2>
+    <div class="faq">
+      <details>
+        <summary>O diagnóstico é gratuito mesmo?</summary>
+        <p>Sim. São 30 minutos sem custo e sem compromisso. Você só recebe uma proposta se quiser.</p>
+      </details>
+      <details>
+        <summary>Já tentei anúncio e não funcionou. Vai ser diferente?</summary>
+        <p>Quase sempre o problema está na estrutura: público errado, ninguém acompanhando ou contato respondido tarde. No diagnóstico a gente olha o que aconteceu e o que muda.</p>
+      </details>
+      <details>
+        <summary>Minha empresa é pequena e local. Funciona para mim?</summary>
+        <p>Funciona. O Google mostra sua empresa para quem está perto e procurando o que você vende. É nesse tipo de busca que negócio local costuma ter o melhor retorno.</p>
+      </details>
+      <details>
+        <summary>Quanto preciso investir em anúncios?</summary>
+        <p>Depende da sua região e da concorrência. No diagnóstico eu mostro um valor realista para começar. Esse dinheiro vai direto para o Google e o Meta.</p>
+      </details>
+      <details>
+        <summary>Não tenho tempo para cuidar de marketing.</summary>
+        <p>Você só precisa dos 30 minutos do diagnóstico. Se trabalharmos juntos, a operação fica comigo.</p>
+      </details>
+      <details>
+        <summary>Você emite nota fiscal?</summary>
+        <p>Sim. O serviço é prestado por empresa com CNPJ.</p>
+      </details>
+      <details>
+        <summary>Você atende minha cidade?</summary>
+        <p>Sim. O atendimento é 100% online, para todo o Brasil.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 10. CTA FINAL -->
+<section class="final center">
+  <div class="glow a" style="left:30%;top:10%;opacity:.22"></div>
+  <div class="wrap">
+    <span class="eyebrow">Diagnóstico gratuito</span>
+    <h2>Seu próximo cliente está procurando agora. <span class="grad">Ele vai encontrar você ou o seu concorrente?</span></h2>
+    <p class="lead">Em 30 minutos você descobre onde está perdendo clientes e sai com um plano para gerar clientes novos todo mês.</p>
+    <div class="form-card">
+      <form data-lead-form="final" novalidate>
+        <label>Nome
+          <input type="text" name="nome" autocomplete="name" required>
+        </label>
+        <label>WhatsApp
+          <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
+        </label>
+        <label>Empresa ou Instagram
+          <input type="text" name="empresa" placeholder="Nome da empresa ou @instagram" required>
+        </label>
+        <label>Segmento
+          <select name="segmento" required>
+            <option value="">Selecione</option>
+            <option>Serviços</option>
+            <option>Comércio ou loja física</option>
+            <option>Saúde ou clínica</option>
+            <option>Loja virtual</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Como os clientes chegam hoje?
+          <select name="origem_clientes" required>
+            <option value="">Selecione</option>
+            <option>Quase tudo por indicação</option>
+            <option>Instagram</option>
+            <option>Google</option>
+            <option>Já invisto em anúncios</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>Quanto pode investir em anúncios por mês?
+          <select name="investimento" required>
+            <option value="">Selecione</option>
+            <option>Ainda não sei</option>
+            <option>Até R$ 1 mil</option>
+            <option>R$ 1 mil a R$ 3 mil</option>
+            <option>Acima de R$ 3 mil</option>
+          </select>
+        </label>
+        <button type="submit" class="btn">Agendar meu diagnóstico gratuito</button>
+        <p class="form-note">Resposta no WhatsApp em até 1 dia útil. Seus dados não são compartilhados.</p>
+      </form>
+      <div class="form-ok">
+        <div class="ok-icon">✓</div>
+        <h4>Recebido!</h4>
+        <p>Vou te chamar no WhatsApp em até 1 dia útil para combinar o melhor horário do seu diagnóstico.</p>
+        <a href="#" data-wa data-cta="obrigado">Prefere adiantar? Me chame no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> DataPulse · <span data-nome>Carlos Eduardo</span><span id="cnpj"></span></span>
+    <span>Atendimento online para todo o Brasil</span>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" data-wa data-cta="float" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.36 4 14.96c0 2.1.56 4.16 1.62 5.97L4 29l8.28-1.6a12.1 12.1 0 0 0 3.76.6C22.66 28 28 22.64 28 16.04 28 9.44 22.66 3 16.04 3zm0 22.9c-1.2 0-2.38-.2-3.5-.58l-.25-.08-4.9.95.98-4.75-.16-.26a9.86 9.86 0 0 1-1.52-5.22c0-5.44 4.42-9.86 9.36-9.86 5.44 0 9.86 4.9 9.86 10.34 0 5.44-4.42 9.46-9.87 9.46zm5.42-7.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+(function(){
+  var C = window.LP_CONFIG;
+  var params = new URLSearchParams(location.search);
+
+  /* Nome, foto, ano, CNPJ */
+  document.querySelectorAll('[data-nome]').forEach(function(el){ el.textContent = C.nome; });
+  var av = document.getElementById('avatar');
+  if (C.fotoUrl) {
+    av.innerHTML = '';
+    var img = new Image(); img.src = C.fotoUrl; img.alt = C.nome; av.appendChild(img);
+  } else {
+    av.textContent = C.nome.split(/\s+/).slice(0,2).map(function(p){return p[0];}).join('').toUpperCase();
+  }
+  document.getElementById('year').textContent = new Date().getFullYear();
+  if (C.cnpj) document.getElementById('cnpj').textContent = ' · CNPJ ' + C.cnpj;
+
+  /* UTMs e IDs de clique, guardados durante a visita */
+  var tracking = {};
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','wbraid','gbraid','fbclid'].forEach(function(k){
+    var v = params.get(k);
+    try { if (v) sessionStorage.setItem('lp_'+k, v); else v = sessionStorage.getItem('lp_'+k); } catch(e){}
+    if (v) tracking[k] = v;
+  });
+
+  /* WhatsApp */
+  function waLink(msg){ return 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(msg); }
+  var defaultMsg = 'Olá, Carlos Eduardo! Vim pelo site e quero agendar o diagnóstico de marketing gratuito.';
+  document.querySelectorAll('[data-wa]').forEach(function(a){
+    a.href = waLink(defaultMsg); a.target = '_blank'; a.rel = 'noopener';
+    a.addEventListener('click', function(){
+      window.dataLayer.push({event:'whatsapp_click', cta_location: a.getAttribute('data-cta')});
+    });
+  });
+
+  /* Máscara de telefone */
+  function maskPhone(v){
+    v = v.replace(/\D/g,'').slice(0,11);
+    if (v.length > 6) return '(' + v.slice(0,2) + ') ' + v.slice(2, v.length-4) + '-' + v.slice(-4);
+    if (v.length > 2) return '(' + v.slice(0,2) + ') ' + v.slice(2);
+    return v;
+  }
+  document.querySelectorAll('input[name="whatsapp"]').forEach(function(i){
+    i.addEventListener('input', function(){ i.value = maskPhone(i.value); });
+  });
+
+  /* Envio do formulário */
+  document.querySelectorAll('[data-lead-form]').forEach(function(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var ok = true, first = null;
+      form.querySelectorAll('[required]').forEach(function(f){
+        var bad = !f.value.trim() || (f.name === 'whatsapp' && f.value.replace(/\D/g,'').length < 10);
+        f.style.borderColor = bad ? '#c2412d' : '';
+        if (bad) { ok = false; if (!first) first = f; }
+      });
+      if (!ok) { first.focus(); return; }
+
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Enviando...';
+
+      var data = Object.fromEntries(new FormData(form).entries());
+      var lead = Object.assign({}, data, tracking, {
+        whatsapp_digitos: '55' + data.whatsapp.replace(/\D/g,''),
+        origem: 'LP Diagnóstico de Marketing',
+        formulario: form.getAttribute('data-lead-form'),
+        pagina: location.href,
+        data_envio: new Date().toISOString()
+      });
+
+      /* Evento de conversão (GTM / Google Ads / Meta) */
+      window.dataLayer.push({event:'generate_lead', form_location: lead.formulario, segmento: data.segmento, investimento: data.investimento});
+
+      function done(){
+        form.style.display = 'none';
+        form.parentNode.querySelector('.form-ok').style.display = 'block';
+      }
+
+      /* Webhook do Make: envio como formulário simples (sem bloqueio de CORS) */
+      if (C.webhookUrl) {
+        var body = new URLSearchParams();
+        Object.keys(lead).forEach(function(k){ body.append(k, lead[k]); });
+        fetch(C.webhookUrl, {method:'POST', mode:'no-cors', body: body, keepalive:true})
+          .then(done, done);
+        setTimeout(done, 2500);
+      } else {
+        done();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
