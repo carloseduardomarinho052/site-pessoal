@@ -579,56 +579,8 @@ window.LP_CONFIG = {
     <span class="eyebrow">Diagnóstico gratuito</span>
     <h2>Seu próximo cliente está procurando agora. <span class="grad">Ele vai encontrar você ou o seu concorrente?</span></h2>
     <p class="lead">Em 30 minutos você descobre onde está perdendo clientes e sai com um plano para gerar clientes novos todo mês.</p>
-    <div class="form-card">
-      <form data-lead-form="final" novalidate>
-        <label>Nome
-          <input type="text" name="nome" autocomplete="name" required>
-        </label>
-        <label>WhatsApp
-          <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required>
-        </label>
-        <label>Empresa ou Instagram
-          <input type="text" name="empresa" placeholder="Nome da empresa ou @instagram" required>
-        </label>
-        <label>Segmento
-          <select name="segmento" required>
-            <option value="">Selecione</option>
-            <option>Serviços</option>
-            <option>Comércio ou loja física</option>
-            <option>Saúde ou clínica</option>
-            <option>Loja virtual</option>
-            <option>Outro</option>
-          </select>
-        </label>
-        <label>Como os clientes chegam hoje?
-          <select name="origem_clientes" required>
-            <option value="">Selecione</option>
-            <option>Quase tudo por indicação</option>
-            <option>Instagram</option>
-            <option>Google</option>
-            <option>Já invisto em anúncios</option>
-            <option>Outro</option>
-          </select>
-        </label>
-        <label>Quanto pode investir em anúncios por mês?
-          <select name="investimento" required>
-            <option value="">Selecione</option>
-            <option>Ainda não sei</option>
-            <option>Até R$ 1 mil</option>
-            <option>R$ 1 mil a R$ 3 mil</option>
-            <option>Acima de R$ 3 mil</option>
-          </select>
-        </label>
-        <button type="submit" class="btn">Agendar meu diagnóstico gratuito</button>
-        <p class="form-note">Resposta no WhatsApp em até 1 dia útil. Seus dados não são compartilhados.</p>
-      </form>
-      <div class="form-ok">
-        <div class="ok-icon">✓</div>
-        <h4>Recebido!</h4>
-        <p>Vou te chamar no WhatsApp em até 1 dia útil para combinar o melhor horário do seu diagnóstico.</p>
-        <a href="#" data-wa data-cta="obrigado">Prefere adiantar? Me chame no WhatsApp</a>
-      </div>
-    </div>
+    <a href="#agendar" class="btn" data-cta="final">Agendar meu diagnóstico gratuito</a>
+    <p class="micro">30 minutos · online · sem compromisso</p>
   </div>
 </section>
 
@@ -675,6 +627,16 @@ window.LP_CONFIG = {
     a.href = waLink(defaultMsg); a.target = '_blank'; a.rel = 'noopener';
     a.addEventListener('click', function(){
       window.dataLayer.push({event:'whatsapp_click', cta_location: a.getAttribute('data-cta')});
+    });
+  });
+
+  /* Botões que levam ao formulário: rolam e focam no primeiro campo */
+  document.querySelectorAll('a[href="#agendar"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var card = document.getElementById('agendar');
+      card.scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(function(){ var f = card.querySelector('input[name="nome"]'); if (f) f.focus({preventScroll:true}); }, 600);
     });
   });
 
